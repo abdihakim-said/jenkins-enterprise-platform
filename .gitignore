@@ -70,3 +70,8 @@ test-iam-permissions.sh
 cleanup-unnecessary-files*.sh
 
 backend.hcl
+
+# Lambda packages built by Terraform archive_file
+modules/cost-optimization/cost_optimizer.zip
+modules/security-automation/security_responder.zip
+modules/inspector/inspector_processor.zip
